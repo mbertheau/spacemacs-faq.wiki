@@ -1,6 +1,8 @@
-Welcome to my Spacemacs FAQ!
+# A Spacemacs FAQ
 
-## How do I install an emacs package from github?
+I want people who are new to Spacemacs to find quick answers to short questions, so I started this FAQ. There's no official Spacemacs FAQ as far as I know. I hope that eventually an official Spacemacs FAQ will replace this one.
+
+### How do I install an emacs package from github?
 
 (since version 0.104) In `.spacemacs` add a line for the package to `dotspacemacs-additional-packages` like this:
 
