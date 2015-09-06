@@ -15,5 +15,5 @@ dotspacemacs-additional-packages
 **Q:** How do I rename a file that's tracked by git that I'm editing already? #file #rename #git <br>
 **A:** (since version 0.103) Use <kbd>SPC : magit-file-rename</kbd>.
 
-**Q:** How can I learn how to use spacemacs?
+**Q:** How can I learn how to use spacemacs? #tutorial <br>
 **A:** Try <kbd>SPC f e h</kbd> and select the Spacemacs Starter Guide. If you're new to modal editing as popularized by vim, try the Evil Emacs Tutorial with `SPC h T`.
