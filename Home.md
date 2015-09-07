@@ -18,7 +18,7 @@ dotspacemacs-additional-packages
 **Q:** How can I learn how to use spacemacs? #tutorial <br>
 **A:** Try <kbd>SPC f e h</kbd> and select the Spacemacs Starter Guide. If you're new to modal editing as popularized by vim, try the Evil Emacs Tutorial with `SPC h T`.
 
-**Q:** How do I use a function of a package in `dotspacemacs/user-config` before the package is loaded?
+**Q:** How do I use a function of a package in `dotspacemacs/user-config` before the package is loaded? <br>
 **A:** Wrap it in `with-eval-after-load` like this:
 
 ```elisp
