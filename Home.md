@@ -17,3 +17,7 @@ dotspacemacs-additional-packages
 
 **Q:** How can I learn how to use spacemacs? #tutorial <br>
 **A:** Try <kbd>SPC f e h</kbd> and select the Spacemacs Starter Guide. If you're new to modal editing as popularized by vim, try the Evil Emacs Tutorial with `SPC h T`.
+
+**Q:** How do I customize settings of a package if that package isn't loaded in `dotspacemacs/user-config`?
+
+**Q:** How do I set indentation settings per directory?
