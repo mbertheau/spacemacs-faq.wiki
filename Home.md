@@ -25,4 +25,19 @@ dotspacemacs-additional-packages
 (with-eval-after-load 'helm (helm-autoresize-mode 1))
 ```
 
-**Q:** How do I set indentation settings per directory?
+**Q:** How do I set indentation or other settings per directory? <br>
+**A:** First, define a directory class with the settings you need:
+
+```elisp
+(dir-locals-set-class-variables
+ 'machtfit '((nil . ((pyvenv-workon . "machtfit")
+                     (fill-column . 100)
+                     (flycheck-flake8rc . "tox.ini")))))
+```
+
+Then assign the directory class to the directory:
+
+```elisp
+(dir-locals-set-directory-class
+ "~/src/machtfit/" 'machtfit)
+```
