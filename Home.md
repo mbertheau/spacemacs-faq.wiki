@@ -1,8 +1,8 @@
-# A Spacemacs FAQ
+# Spacemacs FAQ
 
-I want people who are new to Spacemacs to find quick answers to short questions, so I started this FAQ. There's no official Spacemacs FAQ as far as I know. I hope that eventually an official Spacemacs FAQ will replace this one.
+I wanted people who are new to Spacemacs quickly find answers to short questions, so I started this FAQ. As far as I know, so far no official Spacemacs FAQ exists. I hope eventually this document will be either replaced or merged into the official Spacemacs repo.
 
-**Q:** How do I install an emacs package from github? #package #github <br>
+**Q:** How do I install an Emacs package from github? #package #github <br>
 **A:** (since version 0.104) In `.spacemacs` add a line for the package to `dotspacemacs-additional-packages` like this:
 
 ```elisp
