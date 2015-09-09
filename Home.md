@@ -2,7 +2,7 @@
 
 I wanted people who are new to Spacemacs quickly find answers to short questions, so I started this FAQ. As far as I know, so far no official Spacemacs FAQ exists. I hope eventually this document will be either replaced or merged into the official Spacemacs repo.
 
-**Q:** How do I install an Emacs package from github? #package #github <br>
+#### How do I install an Emacs package from github? #package #github <br>
 **A:** (since version 0.104) In `.spacemacs` add a line for the package to `dotspacemacs-additional-packages` like this:
 
 ```elisp
@@ -12,20 +12,20 @@ dotspacemacs-additional-packages
  )
 ```
 
-**Q:** How do I rename a file that's tracked by git that I'm editing already? #file #rename #git <br>
+#### How do I rename a file that's tracked by git that I'm editing already? #file #rename #git <br>
 **A:** (since version 0.103) Use <kbd>SPC : magit-file-rename</kbd>.
 
-**Q:** How can I learn how to use spacemacs? #tutorial <br>
+#### How can I learn how to use spacemacs? #tutorial <br>
 **A:** Try <kbd>SPC f e h</kbd> and select the Spacemacs Starter Guide. If you're new to modal editing as popularized by vim, try the Evil Emacs Tutorial with `SPC h T`.
 
-**Q:** How do I use a function of a package in `dotspacemacs/user-config` before the package is loaded? <br>
+#### How do I use a function of a package in `dotspacemacs/user-config` before the package is loaded? <br>
 **A:** Wrap it in `with-eval-after-load` like this:
 
 ```elisp
 (with-eval-after-load 'helm (helm-autoresize-mode 1))
 ```
 
-**Q:** How do I set indentation or other settings per directory? <br>
+#### How do I set indentation or other settings per directory? <br>
 **A:** First, define a directory class with the settings you need:
 
 ```elisp
