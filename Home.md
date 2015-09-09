@@ -42,3 +42,6 @@ Then assign the directory class to the directory:
 (dir-locals-set-directory-class
  "~/src/machtfit/" 'machtfit)
 ```
+
+#### Pasting using <kbd>p</kbd> two and more times does strange things
+**A:** This is the paste micro-state, cycling through your previous yanks. Details: https://github.com/syl20bnr/spacemacs/issues/2948
