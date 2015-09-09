@@ -12,6 +12,7 @@ dotspacemacs-additional-packages
  )
 ```
 
+Details: https://github.com/milkypostman/melpa#recipe-format
 #### How do I rename a file that's tracked by git that I'm editing already? #file #rename #git <br>
 **A:** (since version 0.103) Use <kbd>SPC : magit-file-rename</kbd>.
 
