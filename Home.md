@@ -48,3 +48,6 @@ Then assign the directory class to the directory:
 
 #### How do I clean the recent files list?
 **A:** <kbd>M-:</kbd> `(setq recentf-list nil)`
+
+#### How do I use a stable package version from melpa-stable instead of the bleeding edge version from melpa?
+**A:** https://github.com/syl20bnr/spacemacs/issues/3001#issuecomment-140694870
