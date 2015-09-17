@@ -51,3 +51,6 @@ Then assign the directory class to the directory:
 
 #### How do I use a stable package version from melpa-stable instead of the bleeding edge version from melpa?
 **A:** https://github.com/syl20bnr/spacemacs/issues/3001#issuecomment-140694870
+
+#### My django templates are highlighted as HTML only.
+**A:** https://github.com/syl20bnr/spacemacs/issues/3058#issuecomment-141038873
